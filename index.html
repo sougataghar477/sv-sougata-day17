@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/styles.css"/>
+</head>
+<body>
+    <div class="container">
+        <nav class="navbar">
+       
+        <ul class="desktop-links font-normal-size">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Features</a></li>
+            <li><a href="#">Contact Us</a></li>
+        </ul>
+
+        
+        <details class="mobile-links font-normal-size">
+            <summary aria-label="Open menu">☰</summary>
+            <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Features</a></li>
+            <li><a href="#">Contact Us</a></li>
+            </ul>
+        </details>
+        </nav>
+
+        <section class="hero">
+            <div class="left-hero">
+                <h1 class="font-large-size">Welcome To Our Landing Page</h1>
+                <p class="font-normal-size">
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+                </p>
+                <a class="cta-btn font-normal-size" href="#form-section">
+                    See Features
+                </a>
+            </div>
+            <div class="right-hero">
+                <img src="https://images.pexels.com/photos/3826666/pexels-photo-3826666.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2"/>
+            </div>
+        </section>
+        <section class="features">
+            <div class="feature font-normal-size">
+                <h2>Modern</h2>
+                <div class="feature-image">
+                    <img src="https://images.pexels.com/photos/3826666/pexels-photo-3826666.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2"/>
+                </div>
+            </div>
+            <div class="feature font-normal-size">
+                <h2>Spacious</h2>
+                <div class="feature-image">
+                    <img src="https://images.pexels.com/photos/699122/pexels-photo-699122.jpeg"/>
+                </div>
+            </div>
+            <div class="feature font-normal-size">
+                <h2>Accurate</h2>
+                <div class="feature-image">
+                    <img src="https://images.pexels.com/photos/3826666/pexels-photo-3826666.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2"/>
+                </div>
+            </div>
+        </section>
+        <section id="form-section">
+            <form class="left-form" onsubmit="validateForm(event)">
+                <h2 class="font-large-size">Get In Touch</h2>
+                <div class="field font-normal-size">
+                    <label for="name">Name</label>
+                    <input required name="name" id="name" type="text"/>
+                </div>
+                <div class="field font-normal-size">
+                    <label for="email">Email</label>
+                    <input required name="email" id="email" type="email"/>
+                </div>
+                <button class="cta-btn" type="submit">Submit</button>
+            </form>
+            <div class="right-form">
+                <img src="https://images.pexels.com/photos/699122/pexels-photo-699122.jpeg"/>
+            </div>
+        </section>
+    </div>
+    <script src="/main.js"></script>
+</body>
+</html>
